@@ -35,7 +35,7 @@ class OpenApiController extends Controller
      * @return \Illuminate\Contracts\Routing\ResponseFactory|\Illuminate\Http\Response
      * @throws OpenApiException
      */
-    public function openapi(Request $request, string $file = null)
+    public function openapi(Request $request, ?string $file = null)
     {
         if (config('openapi.generate_always')) {
             $this->generateDocs($request);

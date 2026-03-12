@@ -29,7 +29,7 @@ abstract class TestCase extends \Orchestra\Testbench\TestCase
         return [OpenApiServiceProvider::class];
     }
 
-    protected function storage(string $filename = null): string
+    protected function storage(?string $filename = null): string
     {
         $path = __DIR__.'/storage';
 
